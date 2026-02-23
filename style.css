@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  background-color: #182344;
+  padding: 32px 32px 56px 32px;
+  font-family: "Barlow Semi Condensed", sans-serif;
+}
+header {
+  min-height: 96px;
+  padding: 12px;
+  border-radius: 5px;
+  border: 3px solid rgba(255, 255, 255, 0.29);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.score {
+  width: 80px;
+  height: 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border-radius: 4px;
+  background: linear-gradient(0deg, #f3f3f3 0%, #fff 100%);
+  box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.2);
+
+  color: #2a45c2;
+  text-align: center;
+  font-family: "Barlow Semi Condensed";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 1.563px;
+
+  span {
+    color: #565468;
+    text-align: center;
+    font-family: "Barlow Semi Condensed";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 40px; /* 100% */
+  }
+}
+main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 52px;
+  margin-top: 105px;
+}
+.triangle {
+  position: absolute;
+  width: 166px;
+  height: 188px;
+  stroke-width: 15px;
+  stroke: #000;
+  z-index: -1;
+}
+.duo {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.left,
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+p {
+  color: #fff;
+  text-align: center;
+  text-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
+  font-family: "Barlow Semi Condensed";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 32px; /* 213.333% */
+  letter-spacing: 1.875px;
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 140px;
+}
+.rulesBtn {
+  width: 128px;
+  height: 40px;
+  background: radial-gradient(
+    134.34% 134.34% at 50% 0%,
+    #1f3757 0%,
+    #131537 100%
+  );
+  border-radius: 8px;
+  border: 1px solid #fff;
+  color: #fff;
+  text-align: center;
+  font-family: "Barlow Semi Condensed";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 2.5px;
+}
+.rules {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  position: fixed;
+}
+.rules {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  h2 {
+    color: #3b4262;
+    font-family: "Barlow Semi Condensed";
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 32px; /* 100% */
+  }
+  .group {
+    margin-top: 113px;
+    margin-bottom: 155px;
+  }
+}
+.close {
+  width: 19.092px;
+  height: 19.092px;
+  fill: #3b4262;
+  border: none;
+  background-color: #fff;
+}
+.win_lose {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 62px;
+  h3 {
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
+    font-family: "Barlow Semi Condensed";
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+}
+.play_again {
+  width: 220px;
+  height: 48px;
+  border-radius: 8px;
+  background: linear-gradient(0deg, #f3f3f3 0%, #fff 100%);
+  box-shadow: 0 3px 3px 0 rgba(0, 0, 0, 0.2);
+  color: #3b4262;
+  font-family: "Barlow Semi Condensed";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 2.5px;
+  margin-top: 16px;
+}
+.hidden {
+  display: none;
+}
+.block {
+  display: block;
+}
