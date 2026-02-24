@@ -9,7 +9,8 @@ const leftDiv = document.querySelector(".left");
 const rightDiv = document.querySelector(".right");
 const scorText = document.querySelector("span");
 const h3Text = document.querySelector("#h3")
-// console.log(h3Text);
+const footer = document.querySelector("fotter")
+console.log(footer);
 
 let spells = [
   '<img src="./images/blueCircle.svg" alt="paper"  /> ',
@@ -43,6 +44,7 @@ circle.forEach((item) => {
     main.classList.toggle("hidden");
     duo.classList.toggle("hidden");
     win_lose.classList.toggle("hidden");
+    // footer.computedStyleMap.margin = "52px"
     if (choosenSpall == randomIndex) {
         h3Text.textContent = "DROW"
       console.log("drow");

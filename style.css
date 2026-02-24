@@ -20,6 +20,10 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  img{
+   width: 83px; 
+   height: 48px;
+  }
 }
 .score {
   width: 80px;
@@ -54,11 +58,20 @@ header {
 }
 main {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 52px;
+}
+.circles{
+  width: 312px;
+  height: 282px;
+  display: flex;
+  /* flex-wrap: wrap; */
+  /* align-items: center; */
+  justify-content: center;
   margin-top: 105px;
+  position: relative;
+
+  /* gap: 52px; */
 }
 .triangle {
   position: absolute;
@@ -67,6 +80,21 @@ main {
   stroke-width: 15px;
   stroke: #000;
   z-index: -1;
+  top: 50px;
+}
+.blueCircle{
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.yellowCircle{
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.redCircle{
+  position: absolute;
+  bottom: 0;
 }
 .duo {
   display: flex;
@@ -184,6 +212,36 @@ footer {
 .hidden {
   display: none;
 }
-.block {
-  display: block;
+/* @media(min-width: 1024px){
+
+header{
+height: 150px;
+  img{
+   width: 156px; 
+   height: 93px;
+  }
 }
+body{
+  display: flex;
+  flex-direction: column;
+  
+}
+.score {
+  width: 160px;
+  height: 114px;}
+
+  .circles{
+    width: 475px;
+    height: 430px;
+    img{
+      width: 198px;
+      height: 203px;
+    }
+    
+  }
+  
+  .triangle{
+    width: 294px;
+    height: 287px;
+  }
+} */
